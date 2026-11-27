@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #1d1d1f;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .profile-card {
+            position: relative;
+            width: 500px;
+            height: 680px;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.85);
+            border-radius: 22px;
+            background: #1d2a35;
+            color: #fff;
+            box-shadow: none;
+        }
+
+        .cover {
+            height: 205px;
+            background: #1689dc;
+        }
+
+        .profile-row {
+            position: absolute;
+            top: 138px;
+            left: 34px;
+            right: 34px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+        }
+
+        .avatar {
+            width: 170px;
+            height: 170px;
+            display: grid;
+            place-items: center;
+            border: 5px solid #1d2a35;
+            border-radius: 50%;
+            background: #c77be4;
+            font-size: 62px;
+            font-weight: 700;
+            box-shadow: none;
+        }
+
+        .follow {
+            margin-bottom: 18px;
+            min-width: 118px;
+            height: 58px;
+            border: none;
+            border-radius: 32px;
+            background: #cfeef1;
+            color: #4a9d9d;
+            font-size: 24px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: none;
+        }
+
+        .profile-info {
+            position: absolute;
+            top: 335px;
+            left: 34px;
+            right: 34px;
+            bottom: 34px;
+        }
+
+        .name {
+            font-size: 38px;
+            line-height: 1.05;
+            font-weight: 800;
+        }
+
+        .handle {
+            margin-top: 12px;
+            font-size: 26px;
+            font-weight: 700;
+            opacity: 0.95;
+        }
+
+        .bio {
+            width: 352px;
+            margin-top: 22px;
+            font-size: 25px;
+            line-height: 1.42;
+            font-weight: 700;
+        }
+
+        .stats {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border-top: 1px solid rgba(255, 255, 255, 0.55);
+            padding-top: 24px;
+            text-align: center;
+        }
+
+        .stat strong,
+        .stat span {
+            display: block;
+        }
+
+        .stat strong {
+            font-size: 30px;
+            line-height: 2.05;
+        }
+
+        .stat span {
+            margin-top: 9px;
+            font-size: 20px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <article class="profile-card">
+        <div class="cover"></div>
+
+        <div class="profile-row">
+            <div class="avatar">A</div>
+            <button class="follow" type="button">Follow</button>
+        </div>
+
+        <div class="profile-info">
+            <h1 class="name">Ada Codes</h1>
+            <p class="handle">@adacodes</p>
+            <p class="bio">Frontend developer 💻 | Building cool things with HTML, CSS &amp; JavaScript 🔗</p>
+
+            <div class="stats">
+                <div class="stat">
+                    <strong>128</strong>
+                    <span>Posts</span>
+                </div>
+                <div class="stat">
+                    <strong>4.5K</strong>
+                    <span>Followers</span>
+                </div>
+                <div class="stat">
+                    <strong>310</strong>
+                    <span>Following</span>
+                </div>
+            </div>
+        </div>
+    </article>
+</body>
+</html>
